@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# IDA & bin2source
+sudo_output/
+*.i64
+*.idb
+*.nam
+*.til
+.cache/
+
+# IDE
+.vscode/
+.idea/
+.agent/
